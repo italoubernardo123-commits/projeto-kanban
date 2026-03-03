@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2b352b;
+    margin: 0;
+    padding: 20px;
+}
+
+.header_quadro {
+    margin-top: 0px;
+    width: 100%;
+    min-width: 75%;
+    display: flex;
+    border: solid;
+    background:  #545f54;
+    margin-bottom: 20px;
+}
+
+.kanban {
+    display: flex;
+    overflow-x: auto ;
+    gap: 10px;
+}
+.kanban_lista {
+    display: flex;
+    background-color: #a2c7ad;
+    border-radius: 5px;
+    padding: 10px;
+    width: 300px;
+    flex-direction: column;
+    margin-right: 20px;
+    gap: 18px;
+    overflow-y: auto;
+
+}
+
+.lista_title {
+
+    display: flex;
+    justify-content: last;
+    align-items: center;
+    margin-bottom: 0px;
+    margin-top: 1px;
+}
+
+.botao_adicionar {
+    
+    display: Flex;
+    background-color: transparent;
+    border: none;
+    color: #240086;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.card {
+     background-color: #8d8686;
+    border-radius: 12px;
+    padding: 8px;
+    max-width: 100%;
+    min-width: 50%;
+    max-height: 50%;
+    min-height: 50%;
+}
+
+.card_title {
+    width: 90%;
+    padding: 8px;
+    border: rgb(10, 3, 17) solid 1px;
+    border-radius: 12px;
+    background: #0649009c;
+}
+
+.card:hover {
+    background-color: #3c443b ;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.dragging {
+    opacity: 0.5;
+}
